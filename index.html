@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern To‑Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app" aria-label="To-do list application">
+    <header class="app__header">
+      <h1 class="app__title">To‑Do List</h1>
+      <p class="app__subtitle">Stay organized. Add, complete, and remove tasks.</p>
+    </header>
+
+    <section class="input-group" aria-label="Add a new task">
+      <input
+        id="taskInput"
+        class="input-group__input"
+        type="text"
+        placeholder="What do you want to do today?"
+        autocomplete="off"
+      />
+      <button id="addBtn" class="input-group__button" type="button">Add Task</button>
+    </section>
+
+    <section class="stats" aria-label="Task statistics">
+      <div class="stats__item">
+        <span class="stats__label">Total</span>
+        <span id="totalCount" class="stats__value">0</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__label">Completed</span>
+        <span id="completedCount" class="stats__value">0</span>
+      </div>
+    </section>
+
+    <section class="tasks" aria-label="Task list">
+      <ul id="taskList" class="tasks__list" aria-live="polite"></ul>
+    </section>
+
+    <footer class="app__footer">
+      <p class="app__footerText">Your tasks are saved locally in the browser.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
